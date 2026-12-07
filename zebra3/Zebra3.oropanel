@@ -1,0 +1,162 @@
+{
+  "panel": 2,
+  "name": "Zebra3",
+  "author": "Oroboro",
+  "plugins": [
+    "com.u-he.Zebra3"
+  ],
+  "rows": [
+    {
+      "weight": 2,
+      "groups": [
+        {
+          "title": "Filter 1",
+          "items": [
+            {
+              "type": "eq",
+              "range": 18,
+              "span": 2.5,
+              "spectrum": "output",
+              "bands": [
+                {
+                  "shape": "highcut",
+                  "freq": 1041,
+                  "q": {
+                    "param": 1042,
+                    "range": [
+                      0.5,
+                      12
+                    ],
+                    "scale": "log"
+                  },
+                  "slope": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Env 1",
+          "items": [
+            {
+              "type": "envelope",
+              "attack": 315,
+              "decay": 316,
+              "sustain": 317,
+              "release": 318,
+              "span": 2.5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "meter",
+              "source": "output"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "title": "Osc 1",
+          "items": [
+            {
+              "type": "knob",
+              "param": 487,
+              "label": "VOLUME"
+            },
+            {
+              "type": "knob",
+              "param": 481,
+              "label": "TUNE"
+            },
+            {
+              "type": "knob",
+              "param": 484,
+              "label": "MORPH"
+            },
+            {
+              "type": "knob",
+              "param": 493,
+              "label": "UNISON"
+            },
+            {
+              "type": "knob",
+              "param": 494,
+              "label": "DETUNE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "items": [
+            {
+              "type": "knob",
+              "param": 1041,
+              "label": "CUTOFF"
+            },
+            {
+              "type": "knob",
+              "param": 1042,
+              "label": "RESO"
+            },
+            {
+              "type": "knob",
+              "param": 1043,
+              "label": "DRIVE"
+            },
+            {
+              "type": "knob",
+              "param": 1044,
+              "label": "MOD 1"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "knob",
+              "param": 0,
+              "label": "OUTPUT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "title": "Controls",
+          "items": [
+            {
+              "type": "knob",
+              "param": 1,
+              "label": "CTRL A"
+            },
+            {
+              "type": "knob",
+              "param": 2,
+              "label": "CTRL B"
+            },
+            {
+              "type": "knob",
+              "param": 3,
+              "label": "CTRL C"
+            },
+            {
+              "type": "knob",
+              "param": 4,
+              "label": "CTRL D"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "panel",
+  "name": "Zebra3 Panel",
+  "summary": "A compact panel for Zebra3 in Oroboro Studio: oscillator 1, filter 1 with its curve, envelope 1 and the four controls",
+  "type": "Synth",
+  "tags": [
+    "zebra3",
+    "synth",
+    "panel"
+  ],
+  "licence": "CC-BY-4.0",
+  "description": "A compact device panel for Zebra3 in Oroboro Studio's device chain: the controls most sounds start from, on a few short rows, with the filter's curve, the plugin's sound behind it, the amplitude envelope and a level meter. The curve is drawn as a low-pass, the filter's default type, whatever type is chosen. Every control is the card's own knob: it automates, maps to macros and learns MIDI. The plugin's full parameter list stays a click away in the card's menu (Show parameter list).\n\nMade with OroboroStudioPluginPanelSDK, from the parameters of Zebra3 3.0.2 (CLAP).\n\nParameters on the panel:\n\n| Id | Parameter |\n|---|---|\n| 0 | main / Output |\n| 1 | MIDI / Internal Control A |\n| 2 | MIDI / Internal Control B |\n| 3 | MIDI / Internal Control C |\n| 4 | MIDI / Internal Control D |\n| 315 | Env1 / Attack |\n| 316 | Env1 / Decay |\n| 317 | Env1 / Sustain |\n| 318 | Env1 / Release |\n| 481 | Osc1 / Tune |\n| 484 | Osc1 / Curve Morph |\n| 487 | Osc1 / Volume |\n| 493 | Osc1 / Unison |\n| 494 | Osc1 / Detune |\n| 1041 | Filter1 / Cutoff |\n| 1042 | Filter1 / Resonance |\n| 1043 | Filter1 / Drive |\n| 1044 | Filter1 / Mod Depth 1 |"
+}

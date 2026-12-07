@@ -1,0 +1,163 @@
+{
+  "panel": 2,
+  "name": "Serum 2",
+  "author": "Oroboro",
+  "plugins": [
+    "56534558667350736572756D20320000"
+  ],
+  "rows": [
+    {
+      "weight": 2,
+      "groups": [
+        {
+          "title": "Filter 1",
+          "items": [
+            {
+              "type": "eq",
+              "range": 18,
+              "span": 2.5,
+              "spectrum": "output",
+              "bands": [
+                {
+                  "shape": "highcut",
+                  "freq": 2000003,
+                  "q": {
+                    "param": 2000004,
+                    "range": [
+                      0.5,
+                      12
+                    ],
+                    "scale": "log"
+                  },
+                  "slope": 12,
+                  "on": 2000000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Env 1",
+          "items": [
+            {
+              "type": "envelope",
+              "attack": 3000000,
+              "decay": 3000002,
+              "sustain": 3000003,
+              "release": 3000004,
+              "span": 2.5
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "meter",
+              "source": "output"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "title": "Oscillators",
+          "items": [
+            {
+              "type": "knob",
+              "param": 1000001,
+              "label": "A LEVEL",
+              "span": 1.5
+            },
+            {
+              "type": "knob",
+              "param": 1000039,
+              "label": "A WT POS",
+              "span": 1.25
+            },
+            {
+              "type": "knob",
+              "param": 1001001,
+              "label": "B LEVEL",
+              "span": 1.5
+            },
+            {
+              "type": "knob",
+              "param": 1001039,
+              "label": "B WT POS",
+              "span": 1.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "items": [
+            {
+              "type": "switch",
+              "param": 2000000,
+              "label": "FILTER"
+            },
+            {
+              "type": "knob",
+              "param": 2000003,
+              "label": "CUTOFF"
+            },
+            {
+              "type": "knob",
+              "param": 2000004,
+              "label": "RESO"
+            },
+            {
+              "type": "knob",
+              "param": 2000005,
+              "label": "DRIVE"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "knob",
+              "param": 0,
+              "label": "MASTER",
+              "span": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "title": "Macros",
+          "items": [
+            {
+              "type": "knob",
+              "param": 7000000,
+              "label": "MACRO 1"
+            },
+            {
+              "type": "knob",
+              "param": 7001000,
+              "label": "MACRO 2"
+            },
+            {
+              "type": "knob",
+              "param": 7002000,
+              "label": "MACRO 3"
+            },
+            {
+              "type": "knob",
+              "param": 7003000,
+              "label": "MACRO 4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

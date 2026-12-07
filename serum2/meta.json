@@ -1,0 +1,13 @@
+{
+  "kind": "panel",
+  "name": "Serum 2 Panel",
+  "summary": "A compact panel for Serum 2 in Oroboro Studio: oscillators A and B, filter 1 with its curve, envelope 1 and four macros",
+  "type": "Synth",
+  "tags": [
+    "serum 2",
+    "synth",
+    "panel"
+  ],
+  "licence": "CC-BY-4.0",
+  "description": "A compact device panel for Serum 2 in Oroboro Studio's device chain: the controls most sounds start from, on a few short rows, with the filter's curve, the plugin's sound behind it, the amplitude envelope and a level meter. The curve is drawn as a low-pass, the filter's default type, whatever type is chosen. Every control is the card's own knob: it automates, maps to macros and learns MIDI. The plugin's full parameter list stays a click away in the card's menu (Show parameter list).\n\nMade with OroboroStudioPluginPanelSDK, from the parameters of Serum 2 2.1.4 (VST3).\n\nParameters on the panel:\n\n| Id | Parameter |\n|---|---|\n| 0 | Main Vol |\n| 1000001 | OSC A / A Level |\n| 1000039 | OSC A / A WT Pos |\n| 1001001 | OSC B / B Level |\n| 1001039 | OSC B / B WT Pos |\n| 2000000 | Filter 1 / Filter 1 On |\n| 2000003 | Filter 1 / Filter 1 Freq |\n| 2000004 | Filter 1 / Filter 1 Res |\n| 2000005 | Filter 1 / Filter 1 Drive |\n| 3000000 | Env 1 / Env 1 Attack |\n| 3000002 | Env 1 / Env 1 Decay |\n| 3000003 | Env 1 / Env 1 Sustain |\n| 3000004 | Env 1 / Env 1 Release |\n| 7000000 | Macros / Macro 1 |\n| 7001000 | Macros / Macro 2 |\n| 7002000 | Macros / Macro 3 |\n| 7003000 | Macros / Macro 4 |"
+}
