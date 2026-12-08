@@ -1,7 +1,9 @@
 # Oroboro Studio plugin panels
 
-Device panels for other makers' plugins, for Oroboro Studio's device chain, to publish in the
-Community Library. Each folder is one library item:
+Device panels for other makers' plugins, for Oroboro Studio's device chain, made with the
+[Oroboro Studio Plugin Panel SDK](https://github.com/OroboroModular/OroboroStudioPluginPanelSDK)
+and published in the [Community Library](https://www.oroboro.space/library). Each folder is one
+library item:
 
 | Folder | Panel | For |
 |---|---|---|
@@ -10,7 +12,8 @@ Community Library. Each folder is one library item:
 
 In each folder:
 
-- the `.oropanel` file: the panel (made with OroboroStudioPluginPanelSDK, format 2);
+- the `.oropanel` file: the panel (made with the
+  [Plugin Panel SDK](https://github.com/OroboroModular/OroboroStudioPluginPanelSDK), format 2);
 - `meta.json`: the item's `meta` for the library's `POST /items` (`kind: "panel"`, name, summary,
   description, tags, licence CC-BY-4.0);
 - `picture.png`: the panel drawn in a card in Studio, the item's `picture`.
@@ -50,8 +53,10 @@ A change to a panel goes out as the item's next version (`POST /items/{id}/versi
 oropanel check zebra3/Zebra3.oropanel "serum2/Serum 2.oropanel"
 ```
 
-(`oropanel` is OroboroStudioPluginPanelSDK's tool.) To try one in Studio: `oropanel install <file>`
-puts it in your panels folder; Settings > Extensions > Look again reads it.
+(`oropanel` is the [Plugin Panel SDK](https://github.com/OroboroModular/OroboroStudioPluginPanelSDK)'s tool: download
+it from its [releases](https://github.com/OroboroModular/OroboroStudioPluginPanelSDK/releases).) To try one in
+Studio: `oropanel install <file>` puts it in your panels folder; Settings > Extensions > Look
+again reads it.
 
 ## Licence
 
